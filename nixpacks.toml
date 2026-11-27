@@ -1,0 +1,12 @@
+# nixpacks.toml — Railway / Render Nixpacks build config for jager-ambassador-claimer
+[phases.install]
+cmds = ["npm ci --include=dev"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "npm start"
+
+[variables]
+NODE_ENV = "production"
